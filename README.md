@@ -1,3 +1,5 @@
+Projekt zarchiwizowany. Uwaga: kod przesyła client_secret OAuth z przeglądarki (zmienna VITE_), co jest błędem bezpieczeństwa. Nie kopiuj tego wzorca.
+
 # YouTube List Manager
 
 Aplikacja webowa do zarządzania subskrypcjami YouTube. Pozwala przeglądać, filtrować, sortować i organizować kanały w niestandardowe listy - wszystko w jednym miejscu.
